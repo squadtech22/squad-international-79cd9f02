@@ -41,7 +41,7 @@ export const site = {
   // Kept as explicit lines so the footer renders exactly two rather than wrapping
   // to three in a narrow column. The contact page joins them.
   /**
-   * The offices, New York first. Each line keeps its trailing comma so the parts
+   * The offices. Each line keeps its trailing comma so the parts
    * do not run together when they are joined back into one string, and so the
    * join needs only a space.
    */
@@ -69,18 +69,6 @@ export const site = {
         addressLocality: "Wah Cantonment",
         addressRegion: "Punjab",
         addressCountry: "PK",
-      },
-    },
-    {
-      city: "New York",
-      country: "United States",
-      lines: ["276 Holten Ave,", "Staten Island, NY 10309-4028, US"],
-      address: {
-        streetAddress: "276 Holten Ave",
-        addressLocality: "Staten Island",
-        addressRegion: "NY",
-        postalCode: "10309-4028",
-        addressCountry: "US",
       },
     },
   ] as SiteLocation[],

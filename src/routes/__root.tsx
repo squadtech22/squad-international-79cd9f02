@@ -157,8 +157,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             contactType: "customer service",
             email: site.email,
             telephone: site.phone,
-            // Two offices share a country, so the list is deduplicated.
-            areaServed: [...new Set(site.locations.map((l) => l.address.addressCountry))],
+            // Where clients are, not just where offices are: there is no US office,
+            // but US clients are served. Deduplicated since offices share a country.
+            areaServed: [...new Set(["US", ...site.locations.map((l) => l.address.addressCountry)])],
           },
           sameAs: [...site.socials.map((s) => s.url), ...site.profiles.map((p) => p.url)],
         }),
